@@ -3,7 +3,7 @@ import { Code2, Palette, Rocket, Users } from "lucide-react";
 
 const About = () => {
   const skills = [
-    "WordPress", "PHP", "React", "TypeScript", "Next.js", "Node.js", "Tailwind CSS", "MongoDB", "AWS", "Docker", "Git", "Figma"
+    "WordPress", "Claude AI", "ChatGPT", "PHP", "React", "TypeScript", "Next.js", "Node.js", "Tailwind CSS", "MongoDB", "AWS", "Docker", "Git", "Figma"
   ];
 
   const features = [
